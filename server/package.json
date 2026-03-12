@@ -1,0 +1,20 @@
+{
+    "name": "echo-rush-backend",
+    "version": "1.0.0",
+    "description": "Backend for Echo Rush 3D",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js"
+    },
+    "dependencies": {
+        "express": "^4.19.2",
+        "cors": "^2.8.5",
+        "jsonwebtoken": "^9.0.2",
+        "bcryptjs": "^2.4.3",
+        "dotenv": "^16.4.5",
+        "prisma": "^5.15.1",
+        "@prisma/client": "^5.15.1"
+    }
+}

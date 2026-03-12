@@ -1,0 +1,13 @@
+{
+    "name": "echo-rush-3d-root",
+    "private": true,
+    "scripts": {
+        "install:all": "npm install && cd server && npm install",
+        "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+        "dev:frontend": "npm run dev",
+        "dev:backend": "cd server && npm run dev"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
